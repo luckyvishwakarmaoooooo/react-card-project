@@ -6,6 +6,9 @@
     
 }
 
+.div-wrapper{
+  display: inline-block;
+}
 
 .card {
  margin: 20px;
@@ -17,9 +20,13 @@
   font-family: "Inter", sans-serif;
   display: flex;
   flex-direction: column;
+
   gap: 16px;
 }
-
+.logo-wrapper{
+  display: flex;
+  justify-content: space-between;
+}
 
 .card-top {
   display: flex;
@@ -27,12 +34,23 @@
   align-items: center;
 }
 
-.card-top img {
+.brand-logo {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  object-fit: cover;
+  background-color: #fff;   /* important for SVGs */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
 }
+
+.brand-logo img {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;   /* 🔑 key change */
+}
+
 
 .save {
   display: flex;
@@ -72,6 +90,10 @@
   font-weight: 700;
   color: #000;
   margin: 6px 0;
+}
+
+.tags span {
+    background-color: #d3d3d375;
 }
 
 
